@@ -1,0 +1,35 @@
+# langgraph
+# langchain
+# langchain-groq
+# python-dotenv
+# langchain-community
+
+# Core LLM / multi-agent
+langgraph>=0.3.0
+langchain>=1.0.0
+langchain-groq>=0.1.0
+
+# Groq embeddings
+groq>=0.3.1
+
+# Embeddings
+sentence-transformers>=2.2.0
+huggingface-hub>=0.16.0
+transformers>=4.30.0
+numpy>=1.21.0
+
+# Community tools (Google Serper)
+langchain_community>=0.0.224
+
+# Vector store / RAG
+faiss-cpu>=1.7.3
+
+# PDF / file handling
+PyPDF2>=3.0.0
+python-dotenv>=1.0.0
+
+# Web UI
+streamlit>=1.25.0
+
+# Utilities
+typing-extensions>=4.7.1
